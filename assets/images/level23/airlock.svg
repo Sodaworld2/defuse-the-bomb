@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="420" viewBox="0 0 340 420" data-toon="1">
+  <defs><filter id="t14_4" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="4" result="inner" /><feOffset in="inner" dy="-14" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="8" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t4_3" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="3" result="inner" /><feOffset in="inner" dy="-4" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="2" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t5_3" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="3" result="inner" /><feOffset in="inner" dy="-5" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="3" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t3_2" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="2" result="inner" /><feOffset in="inner" dy="-3" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="2" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter></defs><path fill-rule="evenodd" d="M8 8 H332 V412 H8 Z M170 87 A118 118 0 1 1 169.9 87 Z" fill="#4d5876" stroke="#1c1f33" stroke-width="8" filter="url(#t14_4)" />
+
+  
+  <circle cx="170" cy="205" r="139" fill="none" stroke="#1c1f33" stroke-width="18" />
+  <circle cx="170" cy="205" r="139" fill="none" stroke="#56617f" stroke-width="9" />
+  <circle cx="170" cy="205" r="124" fill="none" stroke="#1c1f33" stroke-width="8" />
+  <circle cx="170" cy="205" r="124" fill="none" stroke="#8792b0" stroke-width="3" />
+
+  
+  <g fill="#8792b0" stroke="#1c1f33" stroke-width="4">
+    <circle cx="170" cy="52" r="8" />
+    <circle cx="170" cy="358" r="8" />
+    <circle cx="17" cy="205" r="8" />
+    <circle cx="323" cy="205" r="8" />
+    <circle cx="62" cy="97" r="8" />
+    <circle cx="278" cy="97" r="8" />
+    <circle cx="62" cy="313" r="8" />
+    <circle cx="278" cy="313" r="8" />
+  </g>
+
+  
+  <rect x="12" y="148" width="34" height="34" rx="9" fill="#38415f" stroke="#1c1f33" stroke-width="5" filter="url(#t4_3)" />
+  <rect x="12" y="228" width="34" height="34" rx="9" fill="#38415f" stroke="#1c1f33" stroke-width="5" filter="url(#t4_3)" />
+  <circle cx="29" cy="165" r="6" fill="#1c1f33" />
+  <circle cx="29" cy="245" r="6" fill="#1c1f33" />
+
+  
+  <rect x="286" y="150" width="44" height="110" rx="9" fill="#38415f" stroke="#1c1f33" stroke-width="5" filter="url(#t5_3)" />
+  <circle cx="308" cy="172" r="9" fill="#4cd964" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+  <circle cx="308" cy="200" r="9" fill="#ffd23d" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+  <circle cx="308" cy="228" r="9" fill="#ff4b3e" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+  <rect x="296" y="242" width="24" height="8" rx="4" fill="#1c1f33" />
+
+  
+  <g fill="#ffd23d">
+    <polygon points="36,20 66,20 54,42 24,42" />
+    <polygon points="72,20 102,20 90,42 60,42" />
+    <polygon points="108,20 138,20 126,42 96,42" />
+    <polygon points="202,20 232,20 220,42 190,42" />
+    <polygon points="238,20 268,20 256,42 226,42" />
+    <polygon points="274,20 304,20 292,42 262,42" />
+    <polygon points="36,378 66,378 54,400 24,400" />
+    <polygon points="72,378 102,378 90,400 60,400" />
+    <polygon points="108,378 138,378 126,400 96,400" />
+    <polygon points="202,378 232,378 220,400 190,400" />
+    <polygon points="238,378 268,378 256,400 226,400" />
+    <polygon points="274,378 304,378 292,400 262,400" />
+  </g>
+</svg>

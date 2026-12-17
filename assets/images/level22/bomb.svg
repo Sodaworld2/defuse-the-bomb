@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="380" viewBox="0 0 440 380" data-toon="1">
+  <defs>
+    <clipPath id="l22Body">
+      <rect x="20" y="24" width="400" height="330" rx="64" />
+    </clipPath>
+  <filter id="t14_4" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="4" result="inner" /><feOffset in="inner" dy="-14" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="8" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t9_4" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="4" result="inner" /><feOffset in="inner" dy="-9" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="5" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t11_3" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="3" result="inner" /><feOffset in="inner" dy="-11" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="6" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t7_2" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="2" result="inner" /><feOffset in="inner" dy="-7" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="4" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t5_4" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="4" result="inner" /><feOffset in="inner" dy="-5" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="3" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t3_2" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="2" result="inner" /><feOffset in="inner" dy="-3" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="2" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter><filter id="t5_3" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="erode" radius="3" result="inner" /><feOffset in="inner" dy="-5" result="up" /><feComposite in="inner" in2="up" operator="out" result="bottomBand" /><feFlood flood-color="#000000" flood-opacity="0.28" /><feComposite in2="bottomBand" operator="in" result="shade" /><feOffset in="inner" dy="3" result="down" /><feComposite in="inner" in2="down" operator="out" result="topBand" /><feFlood flood-color="#ffffff" flood-opacity="0.2" /><feComposite in2="topBand" operator="in" result="shine" /><feMerge><feMergeNode in="SourceGraphic" /><feMergeNode in="shade" /><feMergeNode in="shine" /></feMerge></filter></defs>
+
+  
+  <rect x="20" y="24" width="400" height="330" rx="64" fill="#6d799b" stroke="#1c1f33" stroke-width="10" filter="url(#t14_4)" />
+  <rect x="42" y="42" width="356" height="80" rx="30" fill="#8792b0" stroke="#1c1f33" stroke-width="6" filter="url(#t9_4)" />
+
+  
+  <g clip-path="url(#l22Body)">
+    <circle cx="220" cy="150" r="164" fill="#1b2236" stroke="#1c1f33" stroke-width="10" filter="url(#t14_4)" />
+    <circle cx="220" cy="150" r="146" fill="none" stroke="#333d5e" stroke-width="6" />
+    <circle cx="220" cy="150" r="128" fill="none" stroke="#2a3350" stroke-width="4" />
+    <g fill="#ffd23d" opacity="0.8">
+      <polygon points="54,330 88,330 76,354 42,354" />
+      <polygon points="108,330 142,330 130,354 96,354" />
+      <polygon points="162,330 196,330 184,354 150,354" />
+      <polygon points="216,330 250,330 238,354 204,354" />
+      <polygon points="270,330 304,330 292,354 258,354" />
+      <polygon points="324,330 358,330 346,354 312,354" />
+    </g>
+  </g>
+
+  
+  <circle cx="220" cy="140" r="66" fill="#38415f" stroke="#1c1f33" stroke-width="8" filter="url(#t14_4)" />
+  <circle cx="220" cy="140" r="50" fill="#4d5876" stroke="#1c1f33" stroke-width="5" filter="url(#t11_3)" />
+  <circle cx="220" cy="140" r="34" fill="#2c3450" stroke="#1c1f33" stroke-width="4" filter="url(#t7_2)" />
+  <g fill="#8792b0" stroke="#1c1f33" stroke-width="4">
+    <circle cx="220" cy="82" r="7" />
+    <circle cx="270" cy="112" r="7" />
+    <circle cx="270" cy="168" r="7" />
+    <circle cx="220" cy="198" r="7" />
+    <circle cx="170" cy="168" r="7" />
+    <circle cx="170" cy="112" r="7" />
+  </g>
+
+  
+  <circle cx="92" cy="94" r="23" fill="#38415f" stroke="#1c1f33" stroke-width="6" filter="url(#t5_4)" />
+  <circle cx="92" cy="94" r="13" fill="#141a2c" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+
+  
+  <rect x="306" y="58" width="70" height="46" rx="7" fill="#141a2c" stroke="#1c1f33" stroke-width="5" filter="url(#t5_3)" />
+  <g fill="#4cd964">
+    <rect x="314" y="66" width="38" height="6" rx="3" />
+    <rect x="314" y="78" width="52" height="6" rx="3" />
+    <rect x="314" y="90" width="28" height="6" rx="3" />
+  </g>
+
+  
+  <g fill="#38415f" stroke="#1c1f33" stroke-width="4">
+    <circle cx="62" cy="62" r="9" />
+    <circle cx="378" cy="62" r="9" />
+    <circle cx="62" cy="318" r="9" />
+    <circle cx="378" cy="318" r="9" />
+  </g>
+  <rect x="140" y="52" width="90" height="18" rx="9" fill="#ff4b3e" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+  <rect x="150" y="58" width="70" height="6" rx="3" fill="#ffd9d4" opacity="0.8" />
+  <rect x="34" y="166" width="16" height="76" rx="7" fill="#38415f" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+  <rect x="390" y="166" width="16" height="76" rx="7" fill="#38415f" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+  <rect x="118" y="300" width="204" height="14" rx="7" fill="#4d5876" stroke="#1c1f33" stroke-width="4" filter="url(#t3_2)" />
+</svg>
